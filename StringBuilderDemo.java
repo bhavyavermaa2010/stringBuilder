@@ -26,5 +26,7 @@ public class StringBuilderDemo {
         // Length and capacity
         System.out.println("Length: " + sb.length());
         System.out.println("Capacity: " + sb.capacity());
+         System.out.println("Bhavya Verma is a good girl");
+
     }
 }=
